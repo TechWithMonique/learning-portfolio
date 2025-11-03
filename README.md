@@ -3,7 +3,7 @@ A collection of technical projects and learning progress toward an engineering r
 
 
 🎯 Aspiring Engineer 
-🎓 B.S. in Information Technology – University of Denver  
+🎓 B.A. in Information Technology – University of Denver  
 🔧 Focus: PLC Programming, SCADA Systems, Cybersecurity, Scripting, System Configuration
 
 ## 🚀 Current Learning Plan
@@ -28,6 +28,6 @@ A collection of technical projects and learning progress toward an engineering r
 - PowerShell (Microsoft Learn)
 
 ## 📫 Contact
-- 📧 monique.a.dominguez@disney.com
+- 📧 dmngz90@gmail.com
 - 🌐 [LinkedIn Profile](https://www.linkedin.com/in/monique-dominguez-65300b205/)
 
